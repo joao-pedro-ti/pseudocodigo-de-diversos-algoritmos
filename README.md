@@ -1,3 +1,1 @@
-# pseudocodigo de diversos algoritmos
-
-A elaboração de alguns exercícios para exercitar lógica de programação, por meio do VisuAlg.
+Exercícios que eu elaborei em sala de aula na faculdade na matéria de Algoritmos e Lógica de Programação.
